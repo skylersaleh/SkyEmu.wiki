@@ -8,7 +8,7 @@ Compatibility Rankings:
 - "Good": A complete play through of the game is possible with only minor graphical/audio bugs
 - "Perfect": A complete play though of the game has been performed with no noticeable bugs. 
 
-Please post the compatibility in alphabetical order per system. If Compatibility is "Playable" or "Good" because of emulation bugs. Please post a description/link to screenshot to the bugs in the notes section. If providing "Perfect" rating, please leave a note "Tested by <your name>". If you have a video uploaded of your play through, feel free to also include it in the list. 
+Please post the compatibility in alphabetical order per system. If Compatibility is "Playable" or "Good" because of emulation bugs. Please post a description/link to screenshot to the bugs in the notes section. If providing "Perfect" rating, please leave a note "Tested by <your name>". If you have a video uploaded of your play through, feel free to also include it in the notes.  
 
 ## System
 
