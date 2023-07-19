@@ -1,3 +1,5 @@
+# Community Compatibility List
+
 This page is designed to be a single location for the community to post about game compatibility testing. 
 
 Compatibility Rankings:
@@ -8,20 +10,20 @@ Compatibility Rankings:
 
 Please post the compatibility in alphabetical order per system. If Compatibility is "Playable" or "Good" because of emulation bugs. Please post a description/link to screenshot to the bugs in the notes section. If providing "Perfect" rating, please leave a note "Tested by <your name>" 
 
-# System
+## System
 
 - [GBA](#gba)
 - [GB](#gb)
 - [NDS](#nds)
 
-## GBA
+### GBA
 
 | Game                                               | Compatibility | Notes                 | 
 |----------------------------------------------------|---------------|-----------------------|
 | Pokemon Emerald                                    | Perfect       | Tested on Pokemon Bot |
 | Pokemon Fire Red                                   | Perfect       | Tested on Pokemon Bot |
 
-## GB
+### GB
 
 | Game                                               | Compatibility | Notes                 | 
 |----------------------------------------------------|---------------|-----------------------|
@@ -29,7 +31,7 @@ Please post the compatibility in alphabetical order per system. If Compatibility
 | Pokemon Crystal                                    | Playable      | Seems to work correctly, but have not completely played through |
 
 
-## NDS
+### NDS
 
 | Game                                               | Compatibility | Notes                 | 
 |----------------------------------------------------|---------------|-----------------------|
