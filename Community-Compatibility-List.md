@@ -8,7 +8,7 @@ Compatibility Rankings:
 
 Please post the compatibility in alphabetical order per system. If Compatibility is "Playable" or "Good" because of emulation bugs. Please post a description/link to screenshot to the bugs in the notes section. If providing "Perfect" rating, please leave a note "Tested by <your name>" 
 
-## System
+# System
 
 - [GBA](#gba)
 - [GB](#gb)
