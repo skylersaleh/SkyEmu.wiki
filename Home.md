@@ -27,7 +27,7 @@ Please post the compatibility in alphabetical order per system. If Compatibility
 
 | Game                                               | Compatibility | Notes                 | 
 |----------------------------------------------------|---------------|-----------------------|
-| Zelda Oracle of Ages                               | Playable      | Seems to work correctly, but have not completely played through |
+| Legend of Zelda Oracle of Ages                     | Playable      | Seems to work correctly, but have not completely played through |
 | Pokemon Crystal                                    | Playable      | Seems to work correctly, but have not completely played through |
 
 
