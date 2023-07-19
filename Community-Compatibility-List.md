@@ -10,9 +10,9 @@ Please post the compatibility in alphabetical order per system. If Compatibility
 
 ## System
 
-- [GBA](#GBA)
-- [GB](#GB)
-- [NDS](#NDS)
+- [GBA](#gba)
+- [GB](#gb)
+- [NDS](#nds)
 
 ## GBA
 
